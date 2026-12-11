@@ -1,0 +1,214 @@
+{
+ "currentList": {
+  "mega": [
+   {
+    "names": {
+     "English": "Mega Slowbro"
+    },
+    "cpRange": [
+     1382,
+     1454
+    ],
+    "cpRangeBoost": [
+     1728,
+     1817
+    ]
+   }
+  ],
+  "lvl5": [
+   {
+    "names": {
+     "English": "Regidrago"
+    },
+    "cpRange": [
+     1614,
+     1699
+    ],
+    "cpRangeBoost": [
+     2017,
+     2124
+    ]
+   }
+  ],
+  "lvl3": [
+   {
+    "names": {
+     "English": "Raichu"
+    },
+    "cpRange": [
+     1180,
+     1247
+    ],
+    "cpRangeBoost": [
+     1476,
+     1558
+    ]
+   },
+   {
+    "names": {
+     "English": "Garchomp"
+    },
+    "cpRange": [
+     2174,
+     2264
+    ],
+    "cpRangeBoost": [
+     2718,
+     2830
+    ]
+   },
+   {
+    "names": {
+     "English": "Rillaboom"
+    },
+    "cpRange": [
+     1817,
+     1899
+    ],
+    "cpRangeBoost": [
+     2272,
+     2374
+    ]
+   }
+  ],
+  "lvl1": [
+   {
+    "names": {
+     "English": "Bagon"
+    },
+    "cpRange": [
+     612,
+     660
+    ],
+    "cpRangeBoost": [
+     765,
+     826
+    ]
+   },
+   {
+    "names": {
+     "English": "Litten"
+    },
+    "cpRange": [
+     545,
+     591
+    ],
+    "cpRangeBoost": [
+     682,
+     739
+    ]
+   },
+   {
+    "names": {
+     "English": "Frigibax"
+    },
+    "cpRange": [
+     662,
+     712
+    ],
+    "cpRangeBoost": [
+     827,
+     891
+    ]
+   }
+  ],
+  "shadow_lvl5": [
+   {
+    "names": {
+     "English": "Shadow Dialga"
+    },
+    "cpRange": [
+     2145,
+     2307
+    ],
+    "cpRangeBoost": [
+     2682,
+     2884
+    ]
+   }
+  ],
+  "shadow_lvl3": [
+   {
+    "names": {
+     "English": "Shadow Onix"
+    },
+    "cpRange": [
+     541,
+     629
+    ],
+    "cpRangeBoost": [
+     677,
+     787
+    ]
+   },
+   {
+    "names": {
+     "English": "Shadow Lapras"
+    },
+    "cpRange": [
+     1377,
+     1509
+    ],
+    "cpRangeBoost": [
+     1721,
+     1886
+    ]
+   },
+   {
+    "names": {
+     "English": "Shadow Stantler"
+    },
+    "cpRange": [
+     1118,
+     1236
+    ],
+    "cpRangeBoost": [
+     1398,
+     1546
+    ]
+   }
+  ],
+  "shadow_lvl1": [
+   {
+    "names": {
+     "English": "Shadow Dratini"
+    },
+    "cpRange": [
+     495,
+     574
+    ],
+    "cpRangeBoost": [
+     618,
+     717
+    ]
+   },
+   {
+    "names": {
+     "English": "Shadow Cacnea"
+    },
+    "cpRange": [
+     618,
+     709
+    ],
+    "cpRangeBoost": [
+     773,
+     887
+    ]
+   },
+   {
+    "names": {
+     "English": "Shadow Inkay"
+    },
+    "cpRange": [
+     453,
+     529
+    ],
+    "cpRangeBoost": [
+     567,
+     662
+    ]
+   }
+  ]
+ },
+ "source": "leekduck.com"
+}
