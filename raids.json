@@ -3,29 +3,120 @@
   "mega": [
    {
     "names": {
-     "English": "Mega Slowbro"
+     "English": "Gengar"
     },
     "cpRange": [
-     1382,
-     1454
+     1644,
+     1644
     ],
     "cpRangeBoost": [
-     1728,
-     1817
+     2055,
+     2055
     ]
    }
   ],
   "lvl5": [
    {
     "names": {
+     "English": "Latias"
+    },
+    "cpRange": [
+     2006,
+     2006
+    ],
+    "cpRangeBoost": [
+     2507,
+     2507
+    ]
+   },
+   {
+    "names": {
+     "English": "Latios"
+    },
+    "cpRange": [
+     2178,
+     2178
+    ],
+    "cpRangeBoost": [
+     2723,
+     2723
+    ]
+   },
+   {
+    "names": {
+     "English": "Heatran"
+    },
+    "cpRange": [
+     2145,
+     2145
+    ],
+    "cpRangeBoost": [
+     2681,
+     2681
+    ]
+   },
+   {
+    "names": {
+     "English": "Cobalion"
+    },
+    "cpRange": [
+     1727,
+     1727
+    ],
+    "cpRangeBoost": [
+     2159,
+     2159
+    ]
+   },
+   {
+    "names": {
+     "English": "Terrakion"
+    },
+    "cpRange": [
+     2113,
+     2113
+    ],
+    "cpRangeBoost": [
+     2641,
+     2641
+    ]
+   },
+   {
+    "names": {
+     "English": "Virizion"
+    },
+    "cpRange": [
+     1727,
+     1727
+    ],
+    "cpRangeBoost": [
+     2159,
+     2159
+    ]
+   },
+   {
+    "names": {
+     "English": "Regieleki"
+    },
+    "cpRange": [
+     1602,
+     1602
+    ],
+    "cpRangeBoost": [
+     2002,
+     2002
+    ]
+   },
+   {
+    "names": {
      "English": "Regidrago"
     },
     "cpRange": [
-     1614,
+     1699,
      1699
     ],
     "cpRangeBoost": [
-     2017,
+     2124,
      2124
     ]
    }
@@ -36,11 +127,11 @@
      "English": "Raichu"
     },
     "cpRange": [
-     1180,
+     1247,
      1247
     ],
     "cpRangeBoost": [
-     1476,
+     1558,
      1558
     ]
    },
@@ -49,11 +140,11 @@
      "English": "Garchomp"
     },
     "cpRange": [
-     2174,
+     2264,
      2264
     ],
     "cpRangeBoost": [
-     2718,
+     2830,
      2830
     ]
    },
@@ -62,11 +153,11 @@
      "English": "Rillaboom"
     },
     "cpRange": [
-     1817,
+     1899,
      1899
     ],
     "cpRangeBoost": [
-     2272,
+     2374,
      2374
     ]
    }
@@ -77,11 +168,11 @@
      "English": "Bagon"
     },
     "cpRange": [
-     612,
+     660,
      660
     ],
     "cpRangeBoost": [
-     765,
+     826,
      826
     ]
    },
@@ -90,11 +181,11 @@
      "English": "Litten"
     },
     "cpRange": [
-     545,
+     591,
      591
     ],
     "cpRangeBoost": [
-     682,
+     739,
      739
     ]
    },
@@ -103,11 +194,11 @@
      "English": "Frigibax"
     },
     "cpRange": [
-     662,
+     712,
      712
     ],
     "cpRangeBoost": [
-     827,
+     891,
      891
     ]
    }
@@ -118,11 +209,11 @@
      "English": "Shadow Dialga"
     },
     "cpRange": [
-     2145,
+     2307,
      2307
     ],
     "cpRangeBoost": [
-     2682,
+     2884,
      2884
     ]
    }
@@ -133,11 +224,11 @@
      "English": "Shadow Onix"
     },
     "cpRange": [
-     541,
+     629,
      629
     ],
     "cpRangeBoost": [
-     677,
+     787,
      787
     ]
    },
@@ -146,11 +237,11 @@
      "English": "Shadow Lapras"
     },
     "cpRange": [
-     1377,
+     1509,
      1509
     ],
     "cpRangeBoost": [
-     1721,
+     1886,
      1886
     ]
    },
@@ -159,11 +250,11 @@
      "English": "Shadow Stantler"
     },
     "cpRange": [
-     1118,
+     1236,
      1236
     ],
     "cpRangeBoost": [
-     1398,
+     1546,
      1546
     ]
    }
@@ -174,11 +265,11 @@
      "English": "Shadow Dratini"
     },
     "cpRange": [
-     495,
+     574,
      574
     ],
     "cpRangeBoost": [
-     618,
+     717,
      717
     ]
    },
@@ -187,11 +278,11 @@
      "English": "Shadow Cacnea"
     },
     "cpRange": [
-     618,
+     709,
      709
     ],
     "cpRangeBoost": [
-     773,
+     887,
      887
     ]
    },
@@ -200,15 +291,15 @@
      "English": "Shadow Inkay"
     },
     "cpRange": [
-     453,
+     529,
      529
     ],
     "cpRangeBoost": [
-     567,
+     662,
      662
     ]
    }
   ]
  },
- "source": "leekduck.com"
+ "source": "gonewsadvanced.com"
 }
