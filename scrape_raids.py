@@ -40,6 +40,7 @@ def main():
         headers={"User-Agent": "Mozilla/5.0 (raid-widget-personal)", "Cache-Control": "no-cache", "Pragma": "no-cache"})
     html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
     print("HTML LENGTH:", len(html), "| HAS GENGAR:", "Gengar" in html, "| HAS SLOWBRO:", "Slowbro" in html)
+    soup = BeautifulSoup(html, "html.parser")
     lines = [l.strip() for l in soup.get_text("\n").split("\n") if l.strip()]
     data = parse(lines)
     if not any(data.values()):
