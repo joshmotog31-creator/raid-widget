@@ -39,7 +39,7 @@ def main():
     req = urllib.request.Request(URL + "?nocache=" + str(int(time.time())),
         headers={"User-Agent": "Mozilla/5.0 (raid-widget-personal)", "Cache-Control": "no-cache", "Pragma": "no-cache"})
     html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
-    soup = BeautifulSoup(html, "html.parser")
+        print("HTML LENGTH:", len(html), "| HAS GENGAR:", "Gengar" in html, "| HAS SLOWBRO:", "Slowbro" in html)
     lines = [l.strip() for l in soup.get_text("\n").split("\n") if l.strip()]
     data = parse(lines)
     if not any(data.values()):
