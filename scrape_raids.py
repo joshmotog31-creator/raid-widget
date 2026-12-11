@@ -42,6 +42,8 @@ def main():
     lines = [l.strip() for l in soup.get_text("\n").split("\n") if l.strip()]
     data = parse(lines)
     if not any(data.values()):
+        print("TOTAL LINES:", len(lines))
+        print("\n".join(lines[:120]))
         sys.exit("No raid data parsed - page layout may have changed")
     with open("raids.json", "w", encoding="utf-8") as f:
         json.dump({"currentList": data, "source": "leekduck.com"}, f, ensure_ascii=False, indent=1)
