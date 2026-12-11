@@ -1,60 +1,42 @@
-import json, re, sys, time, urllib.request
+import json, re, sys, urllib.request
 from bs4 import BeautifulSoup
 
-URL = "https://leekduck.com/raid-bosses/"
-TYPES = {"Normal","Fire","Water","Electric","Grass","Ice","Fighting","Poison","Ground","Flying",
-         "Psychic","Bug","Rock","Ghost","Dragon","Dark","Steel","Fairy"}
-RANGE = re.compile(r"^([\d,]+)\s*-\s*([\d,]+)$")
+URL = "https://gonewsadvanced.com/raids/"
+HEAD = re.compile(r"(Shadow raids)|Mega\s*\d+\s*bosse?s?|([135])\s*★\s*\d+\s*bosse?s?")
+BOSS = re.compile(r"^\s*(.+?)\s*100%\s*CP\s*\**\s*([\d,]+)\s*\**\s*weather boosted\s*\**\s*([\d,]+)", re.S)
 
-def num(s):
-    return int(s.replace(",", ""))
-
-def parse(lines):
+def parse(text):
     out = {k: [] for k in ["mega","lvl5","lvl3","lvl1","shadow_lvl5","shadow_lvl3","shadow_lvl1"]}
-    shadow, tier, i, n = False, None, 0, len(lines)
-    while i < n:
-        t = lines[i]
-        if t == "Shadow Raids":
-            shadow, tier = True, None
-        elif t == "Mega Raids":
-            tier, shadow = "mega", False
-        elif (m := re.match(r"^([135])-Star Raids$", t)):
-            tier = ("shadow_lvl" if shadow else "lvl") + m.group(1)
-        elif (tier and t == "CP" and i + 3 < n and lines[i+2] == "CP"
-              and RANGE.match(lines[i+1]) and RANGE.match(lines[i+3])):
-            j = i - 1
-            while j >= 0 and lines[j] in TYPES:
-                j -= 1
-            a, b = RANGE.match(lines[i+1]), RANGE.match(lines[i+3])
-            out[tier].append({
-                "names": {"English": lines[j]},
-                "cpRange": [num(a.group(1)), num(a.group(2))],
-                "cpRangeBoost": [num(b.group(1)), num(b.group(2))],
-            })
-            i += 3
-        i += 1
+    text = text[text.find("Raid bosses"):]
+    shadow, tier = False, None
+    for piece in re.split(r"can be\s*shiny", text):
+        m = BOSS.match(piece)
+        if m:
+            name = m.group(1).strip()
+            if tier:
+                a, b = int(m.group(2).replace(",", "")), int(m.group(3).replace(",", ""))
+                out[tier].append({"names": {"English": ("Shadow " + name) if shadow else name},
+                                  "cpRange": [a, a], "cpRangeBoost": [b, b]})
+        for h in HEAD.finditer(piece):
+            if h.group(1):
+                shadow, tier = True, None
+            elif h.group(2):
+                tier = ("shadow_lvl" if shadow else "lvl") + h.group(2)
+            else:
+                tier, shadow = "mega", False
     return out
 
 def main():
-    req = urllib.request.Request(URL + "?nocache=" + str(int(time.time())),
-        headers={
-            "User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "en-US,en;q=0.9",
-            "Cache-Control": "no-cache",
-            "Pragma": "no-cache",
-        })
+    req = urllib.request.Request(URL, headers={
+        "User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36"})
     html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
-    print("HTML LENGTH:", len(html), "| HAS GENGAR:", "Gengar" in html, "| HAS SLOWBRO:", "Slowbro" in html)
-    soup = BeautifulSoup(html, "html.parser")
-    lines = [l.strip() for l in soup.get_text("\n").split("\n") if l.strip()]
-    data = parse(lines)
+    text = BeautifulSoup(html, "html.parser").get_text(" ")
+    data = parse(text)
     if not any(data.values()):
-        print("TOTAL LINES:", len(lines))
-        print("\n".join(lines[:120]))
+        print(text[:1500])
         sys.exit("No raid data parsed - page layout may have changed")
     with open("raids.json", "w", encoding="utf-8") as f:
-        json.dump({"currentList": data, "source": "leekduck.com"}, f, ensure_ascii=False, indent=1)
+        json.dump({"currentList": data, "source": "gonewsadvanced.com"}, f, ensure_ascii=False, indent=1)
     print({k: [b["names"]["English"] for b in v] for k, v in data.items()})
 
 if __name__ == "__main__":
