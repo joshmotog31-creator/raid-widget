@@ -37,7 +37,13 @@ def parse(lines):
 
 def main():
     req = urllib.request.Request(URL + "?nocache=" + str(int(time.time())),
-        headers={"User-Agent": "Mozilla/5.0 (raid-widget-personal)", "Cache-Control": "no-cache", "Pragma": "no-cache"})
+        headers={
+            "User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
+            "Cache-Control": "no-cache",
+            "Pragma": "no-cache",
+        })
     html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
     print("HTML LENGTH:", len(html), "| HAS GENGAR:", "Gengar" in html, "| HAS SLOWBRO:", "Slowbro" in html)
     soup = BeautifulSoup(html, "html.parser")
