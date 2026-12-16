@@ -3,121 +3,30 @@
   "mega": [
    {
     "names": {
-     "English": "→ 22:00 Gengar"
+     "English": "NEW  06:00 Skarmory"
     },
     "cpRange": [
-     1644,
-     1644
+     1204,
+     1204
     ],
     "cpRangeBoost": [
-     2055,
-     2055
+     1506,
+     1506
     ]
    }
   ],
   "lvl5": [
    {
     "names": {
-     "English": "→ 22:00 Latias"
+     "English": "NEW  06:00 Ho-Oh"
     },
     "cpRange": [
-     2006,
-     2006
+     2207,
+     2207
     ],
     "cpRangeBoost": [
-     2507,
-     2507
-    ]
-   },
-   {
-    "names": {
-     "English": "→ 22:00 Latios"
-    },
-    "cpRange": [
-     2178,
-     2178
-    ],
-    "cpRangeBoost": [
-     2723,
-     2723
-    ]
-   },
-   {
-    "names": {
-     "English": "→ 22:00 Heatran"
-    },
-    "cpRange": [
-     2145,
-     2145
-    ],
-    "cpRangeBoost": [
-     2681,
-     2681
-    ]
-   },
-   {
-    "names": {
-     "English": "→ 22:00 Cobalion"
-    },
-    "cpRange": [
-     1727,
-     1727
-    ],
-    "cpRangeBoost": [
-     2159,
-     2159
-    ]
-   },
-   {
-    "names": {
-     "English": "→ 22:00 Terrakion"
-    },
-    "cpRange": [
-     2113,
-     2113
-    ],
-    "cpRangeBoost": [
-     2641,
-     2641
-    ]
-   },
-   {
-    "names": {
-     "English": "→ 22:00 Virizion"
-    },
-    "cpRange": [
-     1727,
-     1727
-    ],
-    "cpRangeBoost": [
-     2159,
-     2159
-    ]
-   },
-   {
-    "names": {
-     "English": "→ 22:00 Regieleki"
-    },
-    "cpRange": [
-     1602,
-     1602
-    ],
-    "cpRangeBoost": [
-     2002,
-     2002
-    ]
-   },
-   {
-    "names": {
-     "English": "→ 22:00 Regidrago"
-    },
-    "cpRange": [
-     1699,
-     1699
-    ],
-    "cpRangeBoost": [
-     2124,
-     2124
+     2759,
+     2759
     ]
    }
   ],
