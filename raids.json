@@ -30,8 +30,101 @@
     ]
    }
   ],
-  "lvl3": [],
-  "lvl1": [],
+  "lvl3": [
+   {
+    "names": {
+     "English": "Wobbuffet"
+    },
+    "cpRange": [
+     586,
+     586
+    ],
+    "cpRangeBoost": [
+     733,
+     733
+    ]
+   },
+   {
+    "names": {
+     "English": "Chimecho"
+    },
+    "cpRange": [
+     1291,
+     1291
+    ],
+    "cpRangeBoost": [
+     1614,
+     1614
+    ]
+   },
+   {
+    "names": {
+     "English": "Hisuian Braviary"
+    },
+    "cpRange": [
+     1608,
+     1608
+    ],
+    "cpRangeBoost": [
+     2010,
+     2010
+    ]
+   }
+  ],
+  "lvl1": [
+   {
+    "names": {
+     "English": "Sableye"
+    },
+    "cpRange": [
+     843,
+     843
+    ],
+    "cpRangeBoost": [
+     1054,
+     1054
+    ]
+   },
+   {
+    "names": {
+     "English": "Meditite"
+    },
+    "cpRange": [
+     396,
+     396
+    ],
+    "cpRangeBoost": [
+     495,
+     495
+    ]
+   },
+   {
+    "names": {
+     "English": "Timburr"
+    },
+    "cpRange": [
+     751,
+     751
+    ],
+    "cpRangeBoost": [
+     939,
+     939
+    ]
+   },
+   {
+    "names": {
+     "English": "Yamask"
+    },
+    "cpRange": [
+     561,
+     561
+    ],
+    "cpRangeBoost": [
+     701,
+     701
+    ]
+   }
+  ],
   "shadow_lvl5": [
    {
     "names": {
