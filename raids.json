@@ -3,7 +3,7 @@
   "mega": [
    {
     "names": {
-     "English": "NEW  06:00 Skarmory"
+     "English": "Skarmory"
     },
     "cpRange": [
      1204,
@@ -18,7 +18,7 @@
   "lvl5": [
    {
     "names": {
-     "English": "NEW  06:00 Ho-Oh"
+     "English": "Ho-Oh"
     },
     "cpRange": [
      2207,
@@ -33,95 +33,95 @@
   "lvl3": [
    {
     "names": {
-     "English": "Wobbuffet"
+     "English": "Alolan Golem"
     },
     "cpRange": [
-     586,
-     586
+     1685,
+     1685
     ],
     "cpRangeBoost": [
-     733,
-     733
+     2106,
+     2106
     ]
    },
    {
     "names": {
-     "English": "Chimecho"
+     "English": "Magneton"
     },
     "cpRange": [
-     1291,
-     1291
+     1420,
+     1420
     ],
     "cpRangeBoost": [
-     1614,
-     1614
+     1775,
+     1775
     ]
    },
    {
     "names": {
-     "English": "Hisuian Braviary"
+     "English": "Alolan Marowak"
     },
     "cpRange": [
-     1608,
-     1608
+     1048,
+     1048
     ],
     "cpRangeBoost": [
-     2010,
-     2010
+     1311,
+     1311
     ]
    }
   ],
   "lvl1": [
    {
     "names": {
-     "English": "Sableye"
+     "English": "Hisuian Growlithe"
     },
     "cpRange": [
-     843,
-     843
+     755,
+     755
     ],
     "cpRangeBoost": [
-     1054,
-     1054
+     944,
+     944
     ]
    },
    {
     "names": {
-     "English": "Meditite"
+     "English": "Bronzor"
     },
     "cpRange": [
-     396,
-     396
+     344,
+     344
     ],
     "cpRangeBoost": [
-     495,
-     495
+     430,
+     430
     ]
    },
    {
     "names": {
-     "English": "Timburr"
+     "English": "Helioptile"
     },
     "cpRange": [
-     751,
-     751
+     533,
+     533
     ],
     "cpRangeBoost": [
-     939,
-     939
+     666,
+     666
     ]
    },
    {
     "names": {
-     "English": "Yamask"
+     "English": "Dedenne"
     },
     "cpRange": [
-     561,
-     561
+     1051,
+     1051
     ],
     "cpRangeBoost": [
-     701,
-     701
+     1315,
+     1315
     ]
    }
   ],
