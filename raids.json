@@ -30,8 +30,101 @@
     ]
    }
   ],
-  "lvl3": [],
-  "lvl1": [],
+  "lvl3": [
+   {
+    "names": {
+     "English": "Alolan Golem"
+    },
+    "cpRange": [
+     1685,
+     1685
+    ],
+    "cpRangeBoost": [
+     2106,
+     2106
+    ]
+   },
+   {
+    "names": {
+     "English": "Magneton"
+    },
+    "cpRange": [
+     1420,
+     1420
+    ],
+    "cpRangeBoost": [
+     1775,
+     1775
+    ]
+   },
+   {
+    "names": {
+     "English": "Alolan Marowak"
+    },
+    "cpRange": [
+     1048,
+     1048
+    ],
+    "cpRangeBoost": [
+     1311,
+     1311
+    ]
+   }
+  ],
+  "lvl1": [
+   {
+    "names": {
+     "English": "Hisuian Growlithe"
+    },
+    "cpRange": [
+     755,
+     755
+    ],
+    "cpRangeBoost": [
+     944,
+     944
+    ]
+   },
+   {
+    "names": {
+     "English": "Bronzor"
+    },
+    "cpRange": [
+     344,
+     344
+    ],
+    "cpRangeBoost": [
+     430,
+     430
+    ]
+   },
+   {
+    "names": {
+     "English": "Helioptile"
+    },
+    "cpRange": [
+     533,
+     533
+    ],
+    "cpRangeBoost": [
+     666,
+     666
+    ]
+   },
+   {
+    "names": {
+     "English": "Dedenne"
+    },
+    "cpRange": [
+     1051,
+     1051
+    ],
+    "cpRangeBoost": [
+     1315,
+     1315
+    ]
+   }
+  ],
   "shadow_lvl5": [
    {
     "names": {
