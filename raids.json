@@ -3,117 +3,91 @@
   "mega": [
    {
     "names": {
-     "English": "→ 22:00 Skarmory"
+     "English": "NEW  06:00 Glalie"
     },
     "cpRange": [
-     1204,
-     1204
+     1203,
+     1203
     ],
     "cpRangeBoost": [
-     1506,
-     1506
+     1504,
+     1504
     ]
    }
   ],
   "lvl5": [
    {
     "names": {
-     "English": "→ 22:00 Ho-Oh"
+     "English": "NEW  06:00 Lugia"
     },
     "cpRange": [
-     2207,
-     2207
+     2115,
+     2115
     ],
     "cpRangeBoost": [
-     2759,
-     2759
+     2645,
+     2645
     ]
    }
   ],
   "lvl3": [
    {
     "names": {
-     "English": "Alolan Golem"
+     "English": "Sudowoodo wearing winter attire"
     },
     "cpRange": [
-     1685,
-     1685
+     1227,
+     1227
     ],
     "cpRangeBoost": [
-     2106,
-     2106
+     1534,
+     1534
     ]
    },
    {
     "names": {
-     "English": "Magneton"
+     "English": "Tangrowth wearing holiday attire"
     },
     "cpRange": [
-     1420,
-     1420
+     1731,
+     1731
     ],
     "cpRangeBoost": [
-     1775,
-     1775
+     2164,
+     2164
     ]
    },
    {
     "names": {
-     "English": "Alolan Marowak"
+     "English": "Charjabug wearing winter attire"
     },
     "cpRange": [
-     1048,
-     1048
+     970,
+     970
     ],
     "cpRangeBoost": [
-     1311,
-     1311
+     1212,
+     1212
+    ]
+   },
+   {
+    "names": {
+     "English": "Clodsire wearing holiday attire"
+    },
+    "cpRange": [
+     1115,
+     1115
+    ],
+    "cpRangeBoost": [
+     1394,
+     1394
     ]
    }
   ],
   "lvl1": [
    {
     "names": {
-     "English": "Hisuian Growlithe"
-    },
-    "cpRange": [
-     755,
-     755
-    ],
-    "cpRangeBoost": [
-     944,
-     944
-    ]
-   },
-   {
-    "names": {
-     "English": "Bronzor"
-    },
-    "cpRange": [
-     344,
-     344
-    ],
-    "cpRangeBoost": [
-     430,
-     430
-    ]
-   },
-   {
-    "names": {
-     "English": "Helioptile"
-    },
-    "cpRange": [
-     533,
-     533
-    ],
-    "cpRangeBoost": [
-     666,
-     666
-    ]
-   },
-   {
-    "names": {
-     "English": "Dedenne"
+     "English": "Dedenne wearing Holiday Attire"
     },
     "cpRange": [
      1051,
@@ -122,6 +96,32 @@
     "cpRangeBoost": [
      1315,
      1315
+    ]
+   },
+   {
+    "names": {
+     "English": "Wooloo wearing Holiday Attire"
+    },
+    "cpRange": [
+     403,
+     403
+    ],
+    "cpRangeBoost": [
+     504,
+     504
+    ]
+   },
+   {
+    "names": {
+     "English": "Rolycoly"
+    },
+    "cpRange": [
+     349,
+     349
+    ],
+    "cpRangeBoost": [
+     437,
+     437
     ]
    }
   ],
