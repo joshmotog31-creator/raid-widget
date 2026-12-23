@@ -13,6 +13,19 @@
      1504,
      1504
     ]
+   },
+   {
+    "names": {
+     "English": "Skarmory"
+    },
+    "cpRange": [
+     1204,
+     1204
+    ],
+    "cpRangeBoost": [
+     1506,
+     1506
+    ]
    }
   ],
   "lvl5": [
@@ -27,6 +40,19 @@
     "cpRangeBoost": [
      2645,
      2645
+    ]
+   },
+   {
+    "names": {
+     "English": "Ho-Oh"
+    },
+    "cpRange": [
+     2207,
+     2207
+    ],
+    "cpRangeBoost": [
+     2759,
+     2759
     ]
    }
   ],
