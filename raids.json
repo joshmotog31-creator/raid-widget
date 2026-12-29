@@ -1,127 +1,46 @@
 {
  "currentList": {
-  "mega": [
-   {
-    "names": {
-     "English": "→ 22:00 Glalie"
-    },
-    "cpRange": [
-     1203,
-     1203
-    ],
-    "cpRangeBoost": [
-     1504,
-     1504
-    ]
-   }
-  ],
-  "lvl5": [
-   {
-    "names": {
-     "English": "→ 22:00 Lugia"
-    },
-    "cpRange": [
-     2115,
-     2115
-    ],
-    "cpRangeBoost": [
-     2645,
-     2645
-    ]
-   }
-  ],
-  "lvl3": [
-   {
-    "names": {
-     "English": "Sudowoodo wearing winter attire"
-    },
-    "cpRange": [
-     1227,
-     1227
-    ],
-    "cpRangeBoost": [
-     1534,
-     1534
-    ]
-   },
-   {
-    "names": {
-     "English": "Tangrowth wearing holiday attire"
-    },
-    "cpRange": [
-     1731,
-     1731
-    ],
-    "cpRangeBoost": [
-     2164,
-     2164
-    ]
-   },
-   {
-    "names": {
-     "English": "Charjabug wearing winter attire"
-    },
-    "cpRange": [
-     970,
-     970
-    ],
-    "cpRangeBoost": [
-     1212,
-     1212
-    ]
-   },
-   {
-    "names": {
-     "English": "Clodsire wearing holiday attire"
-    },
-    "cpRange": [
-     1115,
-     1115
-    ],
-    "cpRangeBoost": [
-     1394,
-     1394
-    ]
-   }
-  ],
+  "mega": [],
+  "lvl5": [],
+  "lvl3": [],
   "lvl1": [
    {
     "names": {
-     "English": "Dedenne wearing Holiday Attire"
+     "English": "Party Top Hat Pikachu"
     },
     "cpRange": [
-     1051,
-     1051
+     536,
+     536
     ],
     "cpRangeBoost": [
-     1315,
-     1315
+     670,
+     670
     ]
    },
    {
     "names": {
-     "English": "Wooloo wearing Holiday Attire"
+     "English": "Jigglypuff wearing a ribbon"
     },
     "cpRange": [
-     403,
-     403
+     413,
+     413
     ],
     "cpRangeBoost": [
-     504,
-     504
+     517,
+     517
     ]
    },
    {
     "names": {
-     "English": "Rolycoly"
+     "English": "Hoothoot wearing a New Year's outfit"
     },
     "cpRange": [
-     349,
-     349
+     387,
+     387
     ],
     "cpRangeBoost": [
-     437,
-     437
+     484,
+     484
     ]
    }
   ],
