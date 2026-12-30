@@ -1,6 +1,20 @@
 {
  "currentList": {
-  "mega": [],
+  "mega": [
+   {
+    "names": {
+     "English": "NEW  06:00 Falinks"
+    },
+    "cpRange": [
+     1347,
+     1347
+    ],
+    "cpRangeBoost": [
+     1683,
+     1683
+    ]
+   }
+  ],
   "lvl5": [],
   "lvl3": [],
   "lvl1": [
