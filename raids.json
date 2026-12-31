@@ -15,45 +15,85 @@
     ]
    }
   ],
-  "lvl5": [],
+  "lvl5": [
+   {
+    "names": {
+     "English": "Tornadus (Therian)"
+    },
+    "cpRange": [
+     1837,
+     1837
+    ],
+    "cpRangeBoost": [
+     2296,
+     2296
+    ]
+   },
+   {
+    "names": {
+     "English": "Thundurus (Therian)"
+    },
+    "cpRange": [
+     2091,
+     2091
+    ],
+    "cpRangeBoost": [
+     2614,
+     2614
+    ]
+   },
+   {
+    "names": {
+     "English": "Landorus (Therian)"
+    },
+    "cpRange": [
+     2241,
+     2241
+    ],
+    "cpRangeBoost": [
+     2801,
+     2801
+    ]
+   }
+  ],
   "lvl3": [
    {
     "names": {
-     "English": "Alolan Raichu"
+     "English": "Galarian Mr. Mime"
     },
     "cpRange": [
-     1306,
-     1306
+     1181,
+     1181
     ],
     "cpRangeBoost": [
-     1633,
-     1633
+     1477,
+     1477
     ]
    },
    {
     "names": {
-     "English": "Primeape"
+     "English": "Aggron"
     },
     "cpRange": [
-     1307,
-     1307
+     1714,
+     1714
     ],
     "cpRangeBoost": [
-     1634,
-     1634
+     2143,
+     2143
     ]
    },
    {
     "names": {
-     "English": "Absol"
+     "English": "Hisuian Avalugg"
     },
     "cpRange": [
-     1443,
-     1443
+     1975,
+     1975
     ],
     "cpRangeBoost": [
-     1805,
-     1805
+     2469,
+     2469
     ]
    }
   ],
