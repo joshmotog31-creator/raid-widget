@@ -16,7 +16,47 @@
    }
   ],
   "lvl5": [],
-  "lvl3": [],
+  "lvl3": [
+   {
+    "names": {
+     "English": "Alolan Raichu"
+    },
+    "cpRange": [
+     1306,
+     1306
+    ],
+    "cpRangeBoost": [
+     1633,
+     1633
+    ]
+   },
+   {
+    "names": {
+     "English": "Primeape"
+    },
+    "cpRange": [
+     1307,
+     1307
+    ],
+    "cpRangeBoost": [
+     1634,
+     1634
+    ]
+   },
+   {
+    "names": {
+     "English": "Absol"
+    },
+    "cpRange": [
+     1443,
+     1443
+    ],
+    "cpRangeBoost": [
+     1805,
+     1805
+    ]
+   }
+  ],
   "lvl1": [
    {
     "names": {
